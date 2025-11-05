@@ -1,1 +1,1 @@
-# data-analytics
+# business analytics
